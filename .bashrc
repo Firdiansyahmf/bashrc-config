@@ -1,5 +1,5 @@
 # =========================================================
-# === HyprMac Style ~/.bashrc by Programf (Version1.1) ====
+# === HyprMac Style ~/.bashrc by Programf (Version 1.2) ====
 # =========================================================
 
 # --- Basic Color ---
@@ -40,7 +40,7 @@ PS1="\[\e[36m\]┌─[\[\e[35m\]\u\[\e[37m\]@\[\e[36m\]\h \[\e[33m\]\$(short_pwd
 # --- Aliases ---
 alias ls='ls --color=auto'
 alias ll='ls -lah --color=auto'
-alias cls='clear'
+alias cls='clear; source ~/.bashrc'
 alias edit='nano ~/.bashrc'
 alias py='python3'
 alias fetch='clear && cyber_header'
