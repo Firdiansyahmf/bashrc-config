@@ -1,5 +1,5 @@
 # =========================================================
-# === HyprMac Style ~/.bashrc by Programf (Version 1.2) ====
+# === HyprMac Style ~/.bashrc by Programf (Version 1.3) ====
 # =========================================================
 
 # --- Basic Color ---
@@ -15,7 +15,7 @@ RESET='\033[0m'
 
 # --- Futuristic Header (UTF-8 Safe) ---
 cyber_header() {
-#  echo -e ""
+# echo -e ""
   echo -e "${BLUE}╔═══════════════════════════════════════════════════╗"
   echo -e "${CYAN}║${GREEN}   ⦿ ⊚ ⦾ ◉  ${BLUE} ${BLUE}HyprMac ${WHITE}bash style loaded!${CYAN} ◉ ⦾ ⊚ ⦿ ${CYAN}  ║${RESET}"
   echo -e "${BLUE}╚═══════════════════════════════════════════════════╝"
@@ -35,7 +35,7 @@ short_pwd() {
 }
 
 # --- Prompt (Cyber Style) ---
-PS1="\[\e[36m\]┌─[\[\e[35m\]\u\[\e[37m\]@\[\e[36m\]\h \[\e[33m\]\$(short_pwd) \[\e[32m\]\$(parse_git_branch)\[\e[36m\]]\n└─\$ \[\e[0m\]"
+PS1="\[\e[1;36m\]┌─[\[\e[1;35m\]\u\[\e[1;37m\]@\[\e[1;36m\]\h\[\e[1;33m\] \$(short_pwd)\[\e[1;32m\] → \$(parse_git_branch)\[\e[1;36m\]]\n\[\e[1;36m\]└─\$ \[\e[0m\]"
 
 # --- Aliases ---
 alias ls='ls --color=auto'
