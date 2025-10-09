@@ -50,7 +50,6 @@ This repository contains my personal Bash configuration (`.bashrc`) with:
 ### 🎨 Customization
 1. Change prompt colors under `# Prompt Theme`
 2. Add your own aliases under `# Custom Aliases`
-3. Enable/disable features like Git branch display or auto suggestions by commenting/uncommenting relevant lines
 
 ---
 
